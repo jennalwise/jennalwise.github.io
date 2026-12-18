@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper *[Gradual C0: Symbolic Execution for Gradual Verification](https://dl.acm.org/doi/10.1145/3704808)* presenting our gradual verifier Gradual C0 has been published at TOPLAS! :sparkles:
+Our paper _[Gradual C0: Symbolic Execution for Gradual Verification](https://dl.acm.org/doi/10.1145/3704808)_ presenting our gradual verifier Gradual C0 has been published at TOPLAS! :sparkles:
