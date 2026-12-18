@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Craig Liu won first place in the undergraduate category of the [SPLASH'24 SRC](https://2024.splashcon.org/track/splash-2024-SRC?) for his work titled *Design of Fractional Permissions for a Gradual Verifier*! :sparkles:
+Craig Liu won first place in the undergraduate category of the [SPLASH'24 SRC](https://2024.splashcon.org/track/splash-2024-SRC?) for his work titled _Design of Fractional Permissions for a Gradual Verifier_! :sparkles:
