@@ -4,7 +4,7 @@
 
 title: Jenna DiVincenzo (Wise) # the website title (if blank, full name will be used instead)
 first_name: Jenna
-middle_name: 
+middle_name:
 last_name: DiVincenzo (Wise)
 contact_note: >
   If you need to contact me, please email me.
@@ -340,7 +340,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [DiVincenzo, Wise]  
+  last_name: [DiVincenzo, Wise]
   first_name: [Jenna, Jenna L]
 
   style: apa
