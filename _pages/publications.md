@@ -6,7 +6,7 @@ description: #publications by categories in reversed chronological order. genera
 nav: false
 ---
 
-† denotes advised PhD/DEng students
+† denotes main PhD/DEng advisees
 
 ### preprint
 <div class="publications">
